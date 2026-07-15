@@ -1,0 +1,6 @@
+{
+  "name": "Alpha-Ginti Adventure",
+  "description": "An interactive, colorful learning game for kids to play and learn alphabets and counting (ginti) with animations and sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
